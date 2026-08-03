@@ -5,6 +5,8 @@
 🎓 Student developer · building fun things with code
 学生开发者，喜欢用代码做有意思的东西
 
+[![Homepage](https://img.shields.io/badge/homepage-bluemeat903.github.io-1c1a17?style=flat-square&logo=githubpages&logoColor=white)](https://bluemeat903.github.io)
+
 </div>
 
 ---
